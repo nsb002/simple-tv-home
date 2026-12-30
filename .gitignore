@@ -1,0 +1,10 @@
+# Tools, builds, keys and anything about one particular TV stay out of git.
+.tools/
+build/
+*.apk
+*.idsig
+*.keystore
+*.jks
+backups/
+.DS_Store
+.tv-address
